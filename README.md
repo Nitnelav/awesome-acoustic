@@ -57,7 +57,6 @@ Read the detailed scope of this list in [SCOPE.md](SCOPE.md).
 | [SQAT](https://github.com/ggrecow/SQAT) | SQAT: a sound quality analysis toolbox for MATLAB. Open-source implementations of key psychoacoustic models and a sound level meter, validated against standards and published data, with ready-to-run examples. | AGS Script |
 | [SpheroidalWaves.jl](https://github.com/brandynlucca/SpheroidalWaves.jl) | Arbitrary-precision prolate and oblate spheroidal wave functions. | Julia |
 | [spectacoular](https://github.com/acoular/spectacoular) | Extension for in-browser GUI applications with Acoular at minimal programming effort | Python |
-| [j-Wave](https://github.com/ucl-bug/jwave) | A JAX-based research framework for differentiable and parallelizable acoustic simulations, on CPU, GPUs and TPUs | Python |
 
 
 ## Signal Processing
