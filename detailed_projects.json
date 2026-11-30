@@ -430,7 +430,7 @@
     ],
     "stars": 1766,
     "forks": 299,
-    "issues": 25,
+    "issues": 26,
     "language_list": {
       "Python": 0.9921655402979899
     },
@@ -606,7 +606,7 @@
     "name": "tascar",
     "url": "https://github.com/gisogrimm/tascar/",
     "description": "toolbox for acoustic scene creation and rendering",
-    "category": "Health",
+    "category": "Health, Ultrasound",
     "techs": [
       "C++"
     ],
@@ -646,7 +646,7 @@
     "name": "openMHA",
     "url": "https://github.com/HoerTech-gGmbH/openMHA",
     "description": "The open Master Hearing Aid (openMHA)",
-    "category": "Health",
+    "category": "Health, Ultrasound",
     "techs": [
       "C",
       "C++",
@@ -672,7 +672,7 @@
     "name": "Cape4all",
     "url": "https://github.com/HoerTech-gGmbH/Cape4all",
     "description": "Open Hardware Multichannel Sound Interface for Hearing Aid Research on Beaglebone Black",
-    "category": "Health",
+    "category": "Health, Ultrasound",
     "techs": [],
     "tags": [],
     "stars": 33,
@@ -2480,7 +2480,7 @@
     "name": "PyMUST",
     "url": "https://github.com/creatis-ULTIM/PyMUST",
     "description": "Python reimplementation of the MUST ultrasound toolbox for synthetic ultrasound image simulation and reconstruction (transducers, delays, B-mode and Doppler beamforming)",
-    "category": "Health",
+    "category": "Health, Ultrasound",
     "techs": [
       "Jupyter Notebook",
       "Python"
@@ -2625,7 +2625,7 @@
     "name": "AcousTools",
     "url": "https://github.com/JoshuaMukherjee/AcousTools",
     "description": "A Python based library for working with acoustic fields for holography",
-    "category": "Ultrasound",
+    "category": "Health, Ultrasound",
     "techs": [
       "Python"
     ],
@@ -2850,7 +2850,7 @@
     "name": "Fullwave 2.5",
     "url": "https://github.com/pinton-lab/fullwave25",
     "description": "Fullwave 2.5: Ultrasound wave propagation simulation with heterogeneous power law attenuation modelling capabilities",
-    "category": "Health",
+    "category": "Health, Ultrasound",
     "techs": [
       "Python"
     ],
@@ -3048,7 +3048,7 @@
     "name": "zea",
     "url": "https://github.com/tue-bmd/zea",
     "description": "zea: A Toolbox for Cognitive Ultrasound Imaging",
-    "category": "Health",
+    "category": "Health, Ultrasound",
     "techs": [
       "Python"
     ],
