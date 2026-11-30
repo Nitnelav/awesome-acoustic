@@ -872,5 +872,12 @@
     "description": "Explanatory note on embeddings, galleries and enrolling new ships without retraining, with a runnable NumPy example",
     "category": "Education",
     "techs": "Python"
+  },
+  {
+    "name": "zea",
+    "url": "https://github.com/tue-bmd/zea",
+    "description": "Toolbox for cognitive ultrasound imaging: ultrasound signal processing, image reconstruction and deep learning, built on Keras 3 (JAX, PyTorch or TensorFlow)",
+    "category": "Health",
+    "techs": "Python"
   }
 ]
