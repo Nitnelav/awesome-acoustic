@@ -57,6 +57,7 @@ Read the detailed scope of this list in [SCOPE.md](SCOPE.md).
 | [SQAT](https://github.com/ggrecow/SQAT) | SQAT: a sound quality analysis toolbox for MATLAB. Open-source implementations of key psychoacoustic models and a sound level meter, validated against standards and published data, with ready-to-run examples. | AGS Script |
 | [SpheroidalWaves.jl](https://github.com/brandynlucca/SpheroidalWaves.jl) | Arbitrary-precision prolate and oblate spheroidal wave functions. | Julia |
 | [spectacoular](https://github.com/acoular/spectacoular) | Extension for in-browser GUI applications with Acoular at minimal programming effort | Python |
+| [j-Wave](https://github.com/ucl-bug/jwave) | A JAX-based research framework for differentiable and parallelizable acoustic simulations, on CPU, GPUs and TPUs | Python |
 
 
 ## Signal Processing
@@ -177,6 +178,7 @@ Read the detailed scope of this list in [SCOPE.md](SCOPE.md).
 | [Cape4all](https://github.com/HoerTech-gGmbH/Cape4all) | Open Hardware Multichannel Sound Interface for Hearing Aid Research on Beaglebone Black | None |
 | [PyMUST](https://github.com/creatis-ULTIM/PyMUST) | Python reimplementation of the MUST ultrasound toolbox for synthetic ultrasound image simulation and reconstruction (transducers, delays, B-mode and Doppler beamforming) | Jupyter Notebook |
 | [Fullwave 2.5](https://github.com/pinton-lab/fullwave25) | Fullwave 2.5: Ultrasound wave propagation simulation with heterogeneous power law attenuation modelling capabilities | Python |
+| [zea](https://github.com/tue-bmd/zea) | zea: A Toolbox for Cognitive Ultrasound Imaging | Python |
 
 
 ## Education
