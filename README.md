@@ -37,6 +37,7 @@ Read the detailed scope of this list in [SCOPE.md](SCOPE.md).
 | [The International Soundscape Database](https://zenodo.org/records/10672568) | The International Soundscape Database contains the results of a series of soundscape assessment campaigns carried out across Europe and China. |  |
 | [room-impulse-responses](https://github.com/RoyJames/room-impulse-responses) | A list of publicly available room impulse response datasets and scripts to download them.  | Shell |
 | [BirdSet](https://github.com/DBD-research-group/BirdSet) | A benchmark dataset collection for bird sound classification | Jupyter Notebook |
+| [Underwater-Acoustic-Synthetic-Dataset](https://huggingface.co/datasets/suniltyagi/underwater-acoustic-synthetic-dataset) | 12,000 synthetic 5-second clips at 16 kHz across four vessel classes and ambient ocean noise, generated from first-principle acoustic models, CC BY 4.0, DOI 10.57967/hf/11191 |  |
 
 
 ## General Tools
@@ -48,13 +49,15 @@ Read the detailed scope of this list in [SCOPE.md](SCOPE.md).
 | [Pyfar](https://github.com/pyfar/pyfar) | python package for acoustics research | Python |
 | [PyTTA](https://github.com/PyTTaMaster/PyTTa) | Python in Technical Acoustics and Vibration | Python |
 | [friture](https://github.com/tlecomte/friture) | Real-time audio visualizations (spectrum, spectrogram, etc.) | Python |
+| [AudioLens](https://github.com/SimZhou/vscode-audiolens) | Audio inspection & analysis extension for Visual Studio Code | TypeScript |
 | [ITA Toolbox](https://www.ita-toolbox.org/) | An open source MATLAB toolbox for acoustics developed by the Institute of Technical Acoustics of the RWTH Aachen University | Matlab |
 | [k-Wave](https://github.com/ucl-bug/k-wave) | A MATLAB toolbox for the time-domain simulation of acoustic wave fields | MATLAB |
 | [k-Wave-python](https://github.com/waltsims/k-wave-python) | A Python interface to k-Wave GPU accelerated binaries | Python |
 | [Mesh2HRTF](https://github.com/Any2HRTF/Mesh2HRTF) | Open software for the numerical calculation of head-related transfer functions | C++ |
 | [SQAT](https://github.com/ggrecow/SQAT) | SQAT: a sound quality analysis toolbox for MATLAB. Open-source implementations of key psychoacoustic models and a sound level meter, validated against standards and published data, with ready-to-run examples. | AGS Script |
-| [SpheroidalWaves.jl](https://github.com/brandynlucca/SpheroidalWaves.jl) | Fast, vectorized computation of spheroidal wave functions with native Fortran kernels | Julia |
+| [SpheroidalWaves.jl](https://github.com/brandynlucca/SpheroidalWaves.jl) | Arbitrary-precision prolate and oblate spheroidal wave functions. | Julia |
 | [spectacoular](https://github.com/acoular/spectacoular) | Extension for in-browser GUI applications with Acoular at minimal programming effort | Python |
+| [j-Wave](https://github.com/ucl-bug/jwave) | A JAX-based research framework for differentiable and parallelizable acoustic simulations, on CPU, GPUs and TPUs | Python |
 
 
 ## Signal Processing
@@ -92,6 +95,7 @@ Read the detailed scope of this list in [SCOPE.md](SCOPE.md).
 | [misuka](https://github.com/misuka-renderer/misuka) | misuka: A differentiable room acoustic renderer | C++ |
 | [DeepONet for Acoustic Wave Propagation](https://github.com/dtu-act/deeponet-acoustic-wave-prop) | Code for training and inferring acoustic wave propagation in 3D | Python |
 | [shroom](https://github.com/Yhonatangayer/shroom) | Spherical Harmonics ROOM, an open-source Python library for room acoustics simulation using Ambisonics, https://arxiv.org/abs/2603.27342, installable via {pip install pyshroom}. | Python |
+| [Diffuser Generator](https://github.com/Chronosauros/diffuser-generator) | Browser generator of printable acoustic diffuser tiles (QRD) by Soundblooms | HTML |
 
 
 ## Environment
@@ -116,7 +120,7 @@ Read the detailed scope of this list in [SCOPE.md](SCOPE.md).
 | [FEniCS](https://github.com/FEniCS/dolfinx) | Next generation FEniCS problem solving environment for solving finite element problems | C++ |
 | [pyOMA2](https://github.com/dagghe/pyOMA2) | Python module for conducting operational modal analysis | Python |
 | [bempp-cl](https://github.com/bempp/bempp-cl) | A fast Python based just-in-time compiling boundary element library | Python |
-| [VIBRA](https://github.com/MOPT-UFSC/VIBRA) | Vibroacoustic Analysis using the Finite Element Method | Python |
+| [VIBRA](https://github.com/MOPT-UFSC/VIBRA) | Vibroacoustic Analysis using the Finite Element Method | Assembly |
 | [pyva](https://github.com/minipief/pyva) | Python toolbox for vibroacoustics | Python |
 | [optimus](https://github.com/optimuslib/optimus) | The official repository of OptimUS: a Python library for solving 3D acoustic wave propagation. | Jupyter Notebook |
 | [openTorsion](https://github.com/Aalto-Arotor/openTorsion) | Open source library for creating torsional finite element models | Jupyter Notebook |
@@ -185,6 +189,7 @@ Read the detailed scope of this list in [SCOPE.md](SCOPE.md).
 | [AcousticsML](https://github.com/RAMshades/AcousticsML) | Tutorial on using machine learning for acoustics. This tutorial covers a wide range of machine learning approaches for acoustic applications. | Jupyter Notebook |
 | [Structure-Borne Sound Lecture](https://github.com/acoular/structure-borne-sound-lecture) | Interactive jupyter lecture notes for structure-borne sound lecture at TU Berlin | Jupyter Notebook |
 | [echopype-examples](https://github.com/echostack-org/echopype-examples) | Echopype example notebooks | Jupyter Notebook |
+| [Re-identifying vessels from radiated noise](https://suniltyagi.in/notes/vessel-re-identification/) | Explanatory note on embeddings, galleries and enrolling new ships without retraining, with a runnable NumPy example | Python |
 
 
 ## AeroAcoustics
