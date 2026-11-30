@@ -22,7 +22,7 @@
       "python",
       "sound"
     ],
-    "stars": 30,
+    "stars": 32,
     "forks": 8,
     "issues": 10,
     "language_list": {
@@ -30,7 +30,7 @@
     },
     "homepage": "https://acoustic-toolbox.readthedocs.io/",
     "created_at": "2024-02-07T08:20:27Z",
-    "updated_at": "2026-09-03T10:33:35Z"
+    "updated_at": "2026-11-15T02:08:54Z"
   },
   {
     "name": "MoSQITo",
@@ -51,8 +51,8 @@
       "sq-metrics"
     ],
     "stars": 178,
-    "forks": 47,
-    "issues": 25,
+    "forks": 48,
+    "issues": 29,
     "language_list": {
       "Python": 1.0
     },
@@ -74,15 +74,15 @@
       "digital-signal-processing",
       "plotting"
     ],
-    "stars": 138,
-    "forks": 20,
-    "issues": 94,
+    "stars": 140,
+    "forks": 21,
+    "issues": 88,
     "language_list": {
       "Python": 1.0
     },
     "homepage": "https://pyfar.org",
     "created_at": "2020-10-27T19:13:03Z",
-    "updated_at": "2026-10-23T11:47:24Z"
+    "updated_at": "2026-11-26T11:30:25Z"
   },
   {
     "name": "PyTTA",
@@ -94,7 +94,7 @@
     ],
     "language": "Python",
     "tags": [],
-    "stars": 111,
+    "stars": 112,
     "forks": 36,
     "issues": 96,
     "language_list": {
@@ -102,7 +102,7 @@
     },
     "homepage": null,
     "created_at": "2018-10-19T21:06:16Z",
-    "updated_at": "2026-11-01T01:34:11Z"
+    "updated_at": "2026-11-13T14:15:00Z"
   },
   {
     "name": "phonometry",
@@ -110,6 +110,7 @@
     "description": "Standards-conformant acoustics library for Python: measurement and metrology, building, environmental and room acoustics, psychoacoustics, electroacoustics, vibration, underwater and aircraft/rotorcraft noise. Every method is implemented from the standard and validated against reference data, with teaching-style docs (formerly PyOctaveBand).",
     "category": "Signal Processing",
     "techs": [
+      "JavaScript",
       "MDX",
       "Python"
     ],
@@ -135,16 +136,17 @@
       "underwater-acoustics",
       "vibration"
     ],
-    "stars": 131,
-    "forks": 28,
-    "issues": 7,
+    "stars": 136,
+    "forks": 26,
+    "issues": 4,
     "language_list": {
-      "Python": 0.67077974666068,
-      "MDX": 0.23626493131894657
+      "Python": 0.6555689938075571,
+      "MDX": 0.22092000623613828,
+      "JavaScript": 0.11550226112941028
     },
-    "homepage": "https://docs.jmrp.io/phonometry/",
+    "homepage": "https://phonometry.dev/",
     "created_at": "2020-06-28T23:01:25Z",
-    "updated_at": "2026-11-04T08:23:55Z"
+    "updated_at": "2026-11-29T07:44:44Z"
   },
   {
     "name": "Acoular",
@@ -164,15 +166,15 @@
       "microphone-array-processing",
       "signal-processing"
     ],
-    "stars": 663,
-    "forks": 165,
-    "issues": 55,
+    "stars": 672,
+    "forks": 167,
+    "issues": 53,
     "language_list": {
-      "Python": 0.9892341997073375
+      "Python": 0.9894443110546319
     },
     "homepage": "https://acoular.org/acoular",
     "created_at": "2015-01-23T11:02:57Z",
-    "updated_at": "2026-10-26T21:41:15Z"
+    "updated_at": "2026-11-22T19:10:18Z"
   },
   {
     "name": "Pyroomacoustics",
@@ -193,15 +195,15 @@
       "room-impulse-response",
       "stft"
     ],
-    "stars": 2002,
-    "forks": 507,
-    "issues": 37,
+    "stars": 2018,
+    "forks": 508,
+    "issues": 39,
     "language_list": {
-      "Python": 0.9012410984376865
+      "Python": 0.9018564182461402
     },
     "homepage": "https://pyroomacoustics.readthedocs.io",
     "created_at": "2015-12-24T13:41:25Z",
-    "updated_at": "2026-11-04T01:02:18Z"
+    "updated_at": "2026-11-29T16:05:01Z"
   },
   {
     "name": "DEISM",
@@ -264,15 +266,15 @@
       "room-acoustics",
       "sound"
     ],
-    "stars": 304,
-    "forks": 73,
-    "issues": 122,
+    "stars": 308,
+    "forks": 75,
+    "issues": 124,
     "language_list": {
       "C++": 0.8123002858483579
     },
     "homepage": "https://i-simpa.univ-gustave-eiffel.fr/",
     "created_at": "2014-03-20T09:11:46Z",
-    "updated_at": "2026-10-28T16:32:59Z"
+    "updated_at": "2026-11-23T12:17:23Z"
   },
   {
     "name": "NoiseModelling",
@@ -299,16 +301,16 @@
       "research",
       "sound-propagation"
     ],
-    "stars": 244,
-    "forks": 103,
-    "issues": 122,
+    "stars": 247,
+    "forks": 105,
+    "issues": 127,
     "language_list": {
-      "Java": 0.6899306041737115,
-      "Groovy": 0.27583692561934076
+      "Java": 0.6892501128919181,
+      "Groovy": 0.2771988158892154
     },
     "homepage": "https://noisemodelling.readthedocs.io/",
     "created_at": "2012-07-12T11:21:06Z",
-    "updated_at": "2026-11-04T07:57:32Z"
+    "updated_at": "2026-11-21T12:09:50Z"
   },
   {
     "name": "NoiseCapture",
@@ -328,16 +330,16 @@
       "measurements",
       "noise-maps"
     ],
-    "stars": 137,
-    "forks": 54,
+    "stars": 141,
+    "forks": 55,
     "issues": 74,
     "language_list": {
-      "Java": 0.5620240267365189,
-      "Groovy": 0.16925372595068197
+      "Java": 0.5645835877615821,
+      "Groovy": 0.16826459580031752
     },
     "homepage": "http://noise-planet.org/fr/noisecapture.html",
     "created_at": "2015-03-25T14:45:36Z",
-    "updated_at": "2026-10-31T20:31:51Z"
+    "updated_at": "2026-11-23T03:48:48Z"
   },
   {
     "name": "OURS",
@@ -374,7 +376,7 @@
     "tags": [],
     "stars": 59,
     "forks": 11,
-    "issues": 34,
+    "issues": 38,
     "language_list": {
       "Python": 0.8704394757131843,
       "R": 0.12865587252634283
@@ -401,8 +403,8 @@
       "sound-pressure-level"
     ],
     "stars": 140,
-    "forks": 27,
-    "issues": 13,
+    "forks": 28,
+    "issues": 12,
     "language_list": {
       "Python": 1.0
     },
@@ -426,15 +428,15 @@
       "birdsong",
       "deep-learning"
     ],
-    "stars": 1741,
-    "forks": 294,
-    "issues": 85,
+    "stars": 1766,
+    "forks": 299,
+    "issues": 25,
     "language_list": {
-      "Python": 0.9910750103905022
+      "Python": 0.9921655402979899
     },
     "homepage": "https://birdnet-team.github.io/BirdNET-Analyzer/",
     "created_at": "2021-09-22T13:29:56Z",
-    "updated_at": "2026-11-03T14:40:18Z"
+    "updated_at": "2026-11-30T07:29:20Z"
   },
   {
     "name": "BirdNET-Pi",
@@ -448,8 +450,8 @@
     ],
     "language": "PHP",
     "tags": [],
-    "stars": 1151,
-    "forks": 151,
+    "stars": 1163,
+    "forks": 153,
     "issues": 62,
     "language_list": {
       "PHP": 0.5908963074409059,
@@ -457,7 +459,7 @@
     },
     "homepage": "https://birdnetpi.com",
     "created_at": "2022-04-21T17:25:55Z",
-    "updated_at": "2026-11-03T14:21:19Z"
+    "updated_at": "2026-11-26T20:30:41Z"
   },
   {
     "name": "PAMGuard",
@@ -476,15 +478,15 @@
       "localisation",
       "whales"
     ],
-    "stars": 73,
-    "forks": 27,
-    "issues": 36,
+    "stars": 76,
+    "forks": 28,
+    "issues": 33,
     "language_list": {
-      "Java": 0.8839491074049313
+      "Java": 0.884767849893781
     },
     "homepage": "http://www.pamguard.org/",
     "created_at": "2022-01-07T10:43:12Z",
-    "updated_at": "2026-10-29T16:22:32Z"
+    "updated_at": "2026-11-12T14:50:39Z"
   },
   {
     "name": "Soundata",
@@ -503,7 +505,7 @@
       "python",
       "urban-sound"
     ],
-    "stars": 359,
+    "stars": 360,
     "forks": 30,
     "issues": 32,
     "language_list": {
@@ -511,7 +513,7 @@
     },
     "homepage": "https://soundata.readthedocs.io/en/stable",
     "created_at": "2021-03-02T00:42:25Z",
-    "updated_at": "2026-10-14T12:08:14Z"
+    "updated_at": "2026-11-20T20:39:40Z"
   },
   {
     "name": "librosa",
@@ -530,15 +532,15 @@
       "python",
       "scipy"
     ],
-    "stars": 8789,
-    "forks": 1099,
-    "issues": 51,
+    "stars": 9281,
+    "forks": 1169,
+    "issues": 45,
     "language_list": {
-      "Python": 0.9997961410482894
+      "Python": 0.999841492642776
     },
     "homepage": "https://librosa.org/",
     "created_at": "2012-10-20T14:21:01Z",
-    "updated_at": "2026-11-04T10:12:06Z"
+    "updated_at": "2026-11-30T15:48:00Z"
   },
   {
     "name": "friture",
@@ -557,15 +559,15 @@
       "spectrum",
       "spectrum-analyzer"
     ],
-    "stars": 1132,
-    "forks": 195,
+    "stars": 1142,
+    "forks": 196,
     "issues": 101,
     "language_list": {
       "Python": 0.9372498607215393
     },
     "homepage": "http://friture.org",
     "created_at": "2009-01-07T11:27:41Z",
-    "updated_at": "2026-11-01T13:09:34Z"
+    "updated_at": "2026-11-26T09:06:15Z"
   },
   {
     "name": "AudioLens",
@@ -590,15 +592,15 @@
       "vscode-extension",
       "waveform"
     ],
-    "stars": 68,
-    "forks": 11,
-    "issues": 4,
+    "stars": 79,
+    "forks": 13,
+    "issues": 5,
     "language_list": {
-      "TypeScript": 0.9686937401946022
+      "TypeScript": 0.9731084956865829
     },
     "homepage": "https://marketplace.visualstudio.com/items?itemName=simzhou.audiolens",
     "created_at": "2026-05-14T11:40:49Z",
-    "updated_at": "2026-11-03T07:40:33Z"
+    "updated_at": "2026-11-29T07:20:21Z"
   },
   {
     "name": "tascar",
@@ -612,13 +614,13 @@
     "tags": [],
     "stars": 48,
     "forks": 13,
-    "issues": 2,
+    "issues": 1,
     "language_list": {
-      "C++": 0.9014086022159165
+      "C++": 0.9014939146814243
     },
     "homepage": "http://www.tascar.org/",
     "created_at": "2013-01-07T12:55:39Z",
-    "updated_at": "2026-11-03T15:49:54Z"
+    "updated_at": "2026-11-06T19:59:37Z"
   },
   {
     "name": "CleanTiPy",
@@ -653,8 +655,8 @@
     ],
     "language": "C",
     "tags": [],
-    "stars": 339,
-    "forks": 98,
+    "stars": 346,
+    "forks": 97,
     "issues": 0,
     "language_list": {
       "C": 0.3286394243680981,
@@ -664,7 +666,7 @@
     },
     "homepage": "http://www.openmha.org",
     "created_at": "2017-02-01T15:26:03Z",
-    "updated_at": "2026-10-28T17:01:33Z"
+    "updated_at": "2026-11-25T08:48:36Z"
   },
   {
     "name": "Cape4all",
@@ -746,15 +748,15 @@
       "python",
       "signal-processing"
     ],
-    "stars": 6272,
-    "forks": 1212,
-    "issues": 204,
+    "stars": 6273,
+    "forks": 1209,
+    "issues": 205,
     "language_list": {
       "Python": 0.9251199871657182
     },
     "homepage": "https://magcil.github.io",
     "created_at": "2014-08-27T12:43:13Z",
-    "updated_at": "2026-10-31T02:44:42Z"
+    "updated_at": "2026-11-26T13:27:52Z"
   },
   {
     "name": "madmom",
@@ -775,15 +777,15 @@
       "scipy",
       "signal-processing"
     ],
-    "stars": 1735,
-    "forks": 292,
-    "issues": 82,
+    "stars": 1747,
+    "forks": 298,
+    "issues": 84,
     "language_list": {
       "Python": 0.9721178665601481
     },
     "homepage": "https://madmom.readthedocs.io",
     "created_at": "2015-09-08T08:19:06Z",
-    "updated_at": "2026-10-31T07:47:34Z"
+    "updated_at": "2026-11-29T15:39:05Z"
   },
   {
     "name": "audioFlux",
@@ -816,7 +818,7 @@
       "wavelet-analysis",
       "wavelet-transform"
     ],
-    "stars": 3382,
+    "stars": 3388,
     "forks": 151,
     "issues": 16,
     "language_list": {
@@ -825,7 +827,7 @@
     },
     "homepage": "https://audioflux.top",
     "created_at": "2023-01-16T09:53:04Z",
-    "updated_at": "2026-11-02T20:16:03Z"
+    "updated_at": "2026-11-27T09:04:46Z"
   },
   {
     "name": "DCASE",
@@ -940,15 +942,15 @@
       "room-impulse-response",
       "speech"
     ],
-    "stars": 621,
-    "forks": 54,
+    "stars": 631,
+    "forks": 53,
     "issues": 3,
     "language_list": {
       "Shell": 1.0
     },
     "homepage": "",
     "created_at": "2021-03-19T20:04:10Z",
-    "updated_at": "2026-10-30T02:33:10Z"
+    "updated_at": "2026-11-28T23:30:55Z"
   },
   {
     "name": "BirdSet",
@@ -966,7 +968,7 @@
       "bioacoustics",
       "deeplearning"
     ],
-    "stars": 80,
+    "stars": 81,
     "forks": 25,
     "issues": 18,
     "language_list": {
@@ -974,7 +976,7 @@
     },
     "homepage": "https://huggingface.co/datasets/DBD-research-group/BirdSet",
     "created_at": "2023-08-21T07:34:55Z",
-    "updated_at": "2026-07-30T19:33:57Z"
+    "updated_at": "2026-11-25T09:00:32Z"
   },
   {
     "name": "HRISK",
@@ -1002,7 +1004,7 @@
       "python-toolkit",
       "raspberry-pi"
     ],
-    "stars": 48,
+    "stars": 49,
     "forks": 8,
     "issues": 21,
     "language": "Python",
@@ -1011,7 +1013,7 @@
     },
     "homepage": "https://acoupi.github.io/acoupi/",
     "created_at": "2023-03-06T16:17:56Z",
-    "updated_at": "2026-10-31T14:54:59Z"
+    "updated_at": "2026-11-13T09:58:12Z"
   },
   {
     "name": "edg-acoustics",
@@ -1030,7 +1032,7 @@
       "wave-based-room-acoustics"
     ],
     "stars": 26,
-    "forks": 5,
+    "forks": 6,
     "issues": 10,
     "language": "Python",
     "language_list": {
@@ -1050,7 +1052,7 @@
     ],
     "description": "The Community Hub for Open-source Room Acoustics Software (CHORAS)",
     "tags": [],
-    "stars": 50,
+    "stars": 55,
     "forks": 15,
     "issues": 40,
     "language": "Batchfile",
@@ -1060,7 +1062,7 @@
     },
     "homepage": "https://choras.readthedocs.io/en/latest/",
     "created_at": "2025-02-02T10:43:43Z",
-    "updated_at": "2026-11-03T18:53:17Z"
+    "updated_at": "2026-11-28T19:45:21Z"
   },
   {
     "name": "Diffusion",
@@ -1072,15 +1074,15 @@
     "description": "This is a diffusion equation model for room acoustics predictions, developed in Python.",
     "tags": [],
     "stars": 11,
-    "forks": 5,
+    "forks": 6,
     "issues": 1,
     "language": "Python",
     "language_list": {
-      "Python": 0.9479343047705358
+      "Python": 0.9468725807412113
     },
     "homepage": "https://building-acoustics-tu-eindhoven.github.io/acousticDE/",
     "created_at": "2023-02-27T15:54:43Z",
-    "updated_at": "2026-11-04T08:59:33Z"
+    "updated_at": "2026-11-11T10:31:42Z"
   },
   {
     "name": "Ono Sensor",
@@ -1147,17 +1149,17 @@
       "parallel-computing",
       "partial-differential-equations"
     ],
-    "stars": 1242,
-    "forks": 263,
-    "issues": 126,
+    "stars": 1261,
+    "forks": 265,
+    "issues": 135,
     "language": "C++",
     "language_list": {
-      "C++": 0.5633850636506453,
-      "Python": 0.41562405980282935
+      "C++": 0.5615300951629482,
+      "Python": 0.4141560856094573
     },
     "homepage": "https://fenicsproject.org",
     "created_at": "2018-04-05T14:02:41Z",
-    "updated_at": "2026-11-02T09:16:51Z"
+    "updated_at": "2026-11-29T18:16:52Z"
   },
   {
     "name": "pyOMA2",
@@ -1171,7 +1173,7 @@
       "operational-modal-analysis",
       "structural-dynamics"
     ],
-    "stars": 71,
+    "stars": 72,
     "forks": 26,
     "issues": 7,
     "language": "Python",
@@ -1180,7 +1182,7 @@
     },
     "homepage": "",
     "created_at": "2023-08-18T17:25:17Z",
-    "updated_at": "2026-10-27T13:23:52Z"
+    "updated_at": "2026-11-24T16:04:35Z"
   },
   {
     "name": "AeroAcoustics.jl",
@@ -1211,16 +1213,16 @@
       "Python"
     ],
     "tags": [],
-    "stars": 1791,
-    "forks": 315,
-    "issues": 61,
+    "stars": 1803,
+    "forks": 317,
+    "issues": 62,
     "language": "Python",
     "language_list": {
       "Python": 0.9799179709882686
     },
     "homepage": null,
     "created_at": "2019-06-05T15:37:35Z",
-    "updated_at": "2026-11-03T08:12:52Z"
+    "updated_at": "2026-11-28T03:28:08Z"
   },
   {
     "name": "YamNet",
@@ -1232,8 +1234,8 @@
     ],
     "description": "A TFLite-compatible fork of YAMNet from tensorflow/models",
     "tags": [],
-    "stars": 31,
-    "forks": 13,
+    "stars": 32,
+    "forks": 12,
     "issues": 2,
     "language": "Jupyter Notebook",
     "language_list": {
@@ -1242,7 +1244,7 @@
     },
     "homepage": "",
     "created_at": "2020-03-15T13:17:52Z",
-    "updated_at": "2026-07-13T19:40:58Z"
+    "updated_at": "2026-11-25T09:54:10Z"
   },
   {
     "name": "CLAP",
@@ -1253,8 +1255,8 @@
     ],
     "description": "Learning audio concepts from natural language supervision",
     "tags": [],
-    "stars": 679,
-    "forks": 52,
+    "stars": 680,
+    "forks": 54,
     "issues": 16,
     "language": "Python",
     "language_list": {
@@ -1262,7 +1264,7 @@
     },
     "homepage": "",
     "created_at": "2022-11-02T17:55:31Z",
-    "updated_at": "2026-10-21T00:13:32Z"
+    "updated_at": "2026-11-17T05:42:23Z"
   },
   {
     "name": "PANN with 1/3 octaves",
@@ -1319,9 +1321,9 @@
       "unilm",
       "xlm-e"
     ],
-    "stars": 22237,
-    "forks": 2701,
-    "issues": 690,
+    "stars": 22251,
+    "forks": 2699,
+    "issues": 691,
     "language": "Python",
     "language_list": {
       "Python": 0.8398989379662931,
@@ -1329,7 +1331,7 @@
     },
     "homepage": "https://aka.ms/GeneralAI",
     "created_at": "2019-07-23T04:15:28Z",
-    "updated_at": "2026-11-03T15:06:07Z"
+    "updated_at": "2026-11-30T14:58:15Z"
   },
   {
     "name": "EAVR-v2",
@@ -1394,7 +1396,7 @@
       "python",
       "python3"
     ],
-    "stars": 63,
+    "stars": 64,
     "forks": 4,
     "issues": 42,
     "language": "Python",
@@ -1403,7 +1405,7 @@
     },
     "homepage": "https://crowsetta.readthedocs.io/en/latest/",
     "created_at": "2018-12-01T03:19:31Z",
-    "updated_at": "2026-10-09T14:15:38Z"
+    "updated_at": "2026-11-14T20:27:19Z"
   },
   {
     "name": "AcousticsML",
@@ -1417,8 +1419,8 @@
       "acoustics",
       "machine-learning"
     ],
-    "stars": 142,
-    "forks": 24,
+    "stars": 144,
+    "forks": 23,
     "issues": 0,
     "language": "Jupyter Notebook",
     "language_list": {
@@ -1426,7 +1428,7 @@
     },
     "homepage": "",
     "created_at": "2024-07-31T23:29:35Z",
-    "updated_at": "2026-11-03T15:15:43Z"
+    "updated_at": "2026-11-19T08:23:26Z"
   },
   {
     "name": "WAPE",
@@ -1438,7 +1440,7 @@
     ],
     "tags": [],
     "stars": 10,
-    "forks": 0,
+    "forks": 1,
     "issues": 0,
     "language": "MATLAB",
     "language_list": {
@@ -1529,7 +1531,7 @@
     "tags": [],
     "stars": 23,
     "forks": 3,
-    "issues": 44,
+    "issues": 42,
     "language": "Python",
     "language_list": {
       "Python": 1.0
@@ -1559,8 +1561,8 @@
     ],
     "language": "MATLAB",
     "tags": [],
-    "stars": 135,
-    "forks": 26,
+    "stars": 141,
+    "forks": 27,
     "issues": 12,
     "language_list": {
       "MATLAB": 0.7286843724643443,
@@ -1568,7 +1570,7 @@
     },
     "homepage": "",
     "created_at": "2022-11-08T10:01:14Z",
-    "updated_at": "2026-10-28T11:31:47Z"
+    "updated_at": "2026-11-27T19:56:35Z"
   },
   {
     "name": "k-Wave-python",
@@ -1589,15 +1591,15 @@
       "ultrasound",
       "wave-equation"
     ],
-    "stars": 235,
-    "forks": 61,
-    "issues": 59,
+    "stars": 236,
+    "forks": 63,
+    "issues": 63,
     "language_list": {
-      "Python": 0.9431757717833336
+      "Python": 0.9434195509610048
     },
     "homepage": "https://k-wave-python.readthedocs.io/en/latest/",
     "created_at": "2022-04-02T15:27:23Z",
-    "updated_at": "2026-11-02T12:45:33Z"
+    "updated_at": "2026-11-26T07:28:40Z"
   },
   {
     "name": "paderwasn",
@@ -1630,7 +1632,7 @@
     ],
     "language": "Python",
     "tags": [],
-    "stars": 229,
+    "stars": 231,
     "forks": 61,
     "issues": 34,
     "language_list": {
@@ -1639,7 +1641,7 @@
     },
     "homepage": "http://www.bempp.com",
     "created_at": "2019-04-16T18:07:34Z",
-    "updated_at": "2026-10-25T02:28:12Z"
+    "updated_at": "2026-11-19T10:33:24Z"
   },
   {
     "name": "Mesh2HRTF",
@@ -1654,9 +1656,9 @@
     ],
     "language": "C++",
     "tags": [],
-    "stars": 200,
-    "forks": 24,
-    "issues": 15,
+    "stars": 205,
+    "forks": 26,
+    "issues": 17,
     "language_list": {
       "C++": 0.4535097369497227,
       "Python": 0.26160840624286025,
@@ -1665,7 +1667,7 @@
     },
     "homepage": null,
     "created_at": "2022-04-13T13:47:26Z",
-    "updated_at": "2026-10-26T18:17:39Z"
+    "updated_at": "2026-11-26T11:36:15Z"
   },
   {
     "name": "acoustic-camera",
@@ -1684,7 +1686,7 @@
       "sound-processing",
       "transformer-models"
     ],
-    "stars": 59,
+    "stars": 61,
     "forks": 10,
     "issues": 2,
     "language_list": {
@@ -1692,7 +1694,7 @@
     },
     "homepage": "",
     "created_at": "2024-11-21T13:12:37Z",
-    "updated_at": "2026-10-31T12:54:39Z"
+    "updated_at": "2026-11-28T15:18:07Z"
   },
   {
     "name": "ObsPy",
@@ -1717,16 +1719,16 @@
       "waveforms",
       "web-services"
     ],
-    "stars": 1345,
-    "forks": 578,
-    "issues": 328,
+    "stars": 1350,
+    "forks": 585,
+    "issues": 337,
     "language_list": {
-      "Python": 0.7445835028599448,
-      "C": 0.11303637862291209
+      "Python": 0.7448273268431062,
+      "C": 0.11292847259340119
     },
     "homepage": "https://www.obspy.org",
     "created_at": "2012-09-08T19:17:46Z",
-    "updated_at": "2026-11-04T05:36:42Z"
+    "updated_at": "2026-11-27T04:23:59Z"
   },
   {
     "name": "VIBRA",
@@ -1739,16 +1741,16 @@
     ],
     "language": "Assembly",
     "tags": [],
-    "stars": 21,
+    "stars": 23,
     "forks": 4,
-    "issues": 31,
+    "issues": 37,
     "language_list": {
       "Assembly": 0.742248510929244,
       "Python": 0.2575202252530622
     },
     "homepage": "",
     "created_at": "2023-07-05T16:44:00Z",
-    "updated_at": "2026-10-28T00:04:46Z"
+    "updated_at": "2026-11-21T22:03:35Z"
   },
   {
     "name": "pyva",
@@ -1761,14 +1763,14 @@
     "language": "Python",
     "tags": [],
     "stars": 38,
-    "forks": 12,
-    "issues": 0,
+    "forks": 13,
+    "issues": 1,
     "language_list": {
-      "Python": 0.9999610462964766
+      "Python": 0.9999610668614362
     },
     "homepage": null,
     "created_at": "2022-03-06T10:41:10Z",
-    "updated_at": "2026-10-28T00:04:44Z"
+    "updated_at": "2026-11-05T16:40:09Z"
   },
   {
     "name": "sottek-hearing-model",
@@ -1808,14 +1810,14 @@
     "tags": [],
     "stars": 25,
     "forks": 15,
-    "issues": 31,
+    "issues": 34,
     "language_list": {
       "Python": 0.8285202243977047,
       "Jupyter Notebook": 0.17147977560229535
     },
     "homepage": "https://pyfar.org/",
     "created_at": "2020-09-10T14:58:47Z",
-    "updated_at": "2026-09-15T18:49:59Z"
+    "updated_at": "2026-11-26T11:31:14Z"
   },
   {
     "name": "Pyrocko",
@@ -1834,8 +1836,8 @@
       "seismology"
     ],
     "stars": 253,
-    "forks": 90,
-    "issues": 48,
+    "forks": 91,
+    "issues": 49,
     "language_list": {
       "Python": 0.9013771317002064
     },
@@ -1860,7 +1862,7 @@
       "visualization-tool"
     ],
     "stars": 87,
-    "forks": 7,
+    "forks": 8,
     "issues": 6,
     "language_list": {
       "C++": 0.9682167173194839
@@ -1907,7 +1909,7 @@
     "forks": 23,
     "issues": 5,
     "language_list": {
-      "AGS Script": 0.9236535976025916
+      "AGS Script": 0.922139474189488
     },
     "homepage": "",
     "created_at": "2023-04-12T15:28:00Z",
@@ -1924,15 +1926,15 @@
     ],
     "language": "Jupyter Notebook",
     "tags": [],
-    "stars": 35,
+    "stars": 36,
     "forks": 14,
-    "issues": 2,
+    "issues": 4,
     "language_list": {
       "Jupyter Notebook": 0.9663849611816094
     },
     "homepage": "",
     "created_at": "2022-03-20T22:33:13Z",
-    "updated_at": "2026-08-27T19:53:25Z"
+    "updated_at": "2026-11-05T19:52:13Z"
   },
   {
     "name": "opensoundscape",
@@ -1944,15 +1946,15 @@
     ],
     "language": "Python",
     "tags": [],
-    "stars": 223,
-    "forks": 34,
-    "issues": 100,
+    "stars": 225,
+    "forks": 35,
+    "issues": 102,
     "language_list": {
       "Python": 1.0
     },
     "homepage": "http://opensoundscape.org",
     "created_at": "2018-09-17T20:14:21Z",
-    "updated_at": "2026-10-22T11:16:58Z"
+    "updated_at": "2026-11-21T11:31:36Z"
   },
   {
     "name": "pyDMD",
@@ -1974,15 +1976,15 @@
       "python",
       "scientific-machine-learning"
     ],
-    "stars": 1265,
-    "forks": 371,
-    "issues": 56,
+    "stars": 1269,
+    "forks": 373,
+    "issues": 61,
     "language_list": {
       "Python": 0.984188764977485
     },
     "homepage": "https://pydmd.github.io/PyDMD/",
     "created_at": "2017-06-12T12:33:47Z",
-    "updated_at": "2026-11-01T09:25:07Z"
+    "updated_at": "2026-11-30T13:49:01Z"
   },
   {
     "name": "GSound-SIR",
@@ -1994,7 +1996,7 @@
     ],
     "language": "C++",
     "tags": [],
-    "stars": 91,
+    "stars": 92,
     "forks": 9,
     "issues": 0,
     "language_list": {
@@ -2002,7 +2004,7 @@
     },
     "homepage": null,
     "created_at": "2025-02-10T05:53:49Z",
-    "updated_at": "2026-10-02T04:38:28Z"
+    "updated_at": "2026-11-11T21:43:28Z"
   },
   {
     "name": "Sesenta: Open Source Acoustic Camera",
@@ -2074,11 +2076,11 @@
     "forks": 1,
     "issues": 0,
     "language_list": {
-      "Jupyter Notebook": 0.9104530609095751
+      "Jupyter Notebook": 0.9103948316370077
     },
     "homepage": "",
     "created_at": "2025-10-24T16:43:55Z",
-    "updated_at": "2026-09-03T08:11:59Z"
+    "updated_at": "2026-11-09T15:14:57Z"
   },
   {
     "name": "misuka",
@@ -2098,14 +2100,14 @@
     ],
     "stars": 61,
     "forks": 4,
-    "issues": 9,
+    "issues": 7,
     "language_list": {
-      "C++": 0.7096963304937878,
-      "Python": 0.2569199198399941
+      "C++": 0.7095385591844446,
+      "Python": 0.2570851126304261
     },
     "homepage": "https://www.tu.berlin/en/ak/research/projects/differentiable-acoustic-path-tracing",
     "created_at": "2025-07-18T07:14:33Z",
-    "updated_at": "2026-10-08T19:43:38Z"
+    "updated_at": "2026-11-04T19:40:18Z"
   },
   {
     "name": "DeepONet for Acoustic Wave Propagation",
@@ -2146,15 +2148,15 @@
     ],
     "language": "Jupyter Notebook",
     "tags": [],
-    "stars": 13,
+    "stars": 14,
     "forks": 6,
-    "issues": 10,
+    "issues": 5,
     "language_list": {
       "Jupyter Notebook": 0.9965330053626354
     },
     "homepage": null,
     "created_at": "2019-10-08T14:18:05Z",
-    "updated_at": "2026-10-20T13:11:36Z"
+    "updated_at": "2026-11-09T09:38:02Z"
   },
   {
     "name": "acousticTS",
@@ -2172,9 +2174,9 @@
     "forks": 0,
     "issues": 0,
     "language_list": {
-      "R": 0.6967760649903395,
-      "C++": 0.17007802933861507,
-      "Fortran": 0.10572680539319919
+      "R": 0.5231734756328812,
+      "C++": 0.3283946742692966,
+      "Fortran": 0.1290126540919053
     },
     "homepage": "https://brandynlucca.github.io/acousticTS/",
     "created_at": "2018-12-16T03:47:22Z",
@@ -2204,7 +2206,7 @@
     ],
     "stars": 1,
     "forks": 1,
-    "issues": 0,
+    "issues": 4,
     "language_list": {
       "Julia": 1.0
     },
@@ -2215,7 +2217,7 @@
   {
     "name": "SpheroidalWaves.jl",
     "url": "https://github.com/brandynlucca/SpheroidalWaves.jl",
-    "description": "Fast, vectorized computation of spheroidal wave functions with native Fortran kernels",
+    "description": "Arbitrary-precision prolate and oblate spheroidal wave functions.",
     "category": "General Tools",
     "techs": [
       "Fortran",
@@ -2238,11 +2240,12 @@
     "forks": 0,
     "issues": 1,
     "language_list": {
-      "Julia": 0.9640449026177914
+      "Julia": 0.8051113882315245,
+      "Fortran": 0.16566867057030657
     },
     "homepage": "https://brandynlucca.github.io/SpheroidalWaves.jl",
     "created_at": "2026-04-24T07:37:28Z",
-    "updated_at": "2026-10-23T03:48:54Z"
+    "updated_at": "2026-11-12T04:12:53Z"
   },
   {
     "name": "echoSMs",
@@ -2264,14 +2267,14 @@
     ],
     "stars": 23,
     "forks": 6,
-    "issues": 12,
+    "issues": 11,
     "language_list": {
       "Python": 0.5764793910717073,
       "MATLAB": 0.34278952175371924
     },
     "homepage": "https://ices-tools-dev.github.io/echoSMs/",
     "created_at": "2024-05-23T10:27:10Z",
-    "updated_at": "2026-10-31T20:36:10Z"
+    "updated_at": "2026-11-05T19:16:56Z"
   },
   {
     "name": "echopype",
@@ -2295,14 +2298,14 @@
       "zarr"
     ],
     "stars": 143,
-    "forks": 97,
-    "issues": 117,
+    "forks": 98,
+    "issues": 122,
     "language_list": {
-      "Python": 0.9941284844241584
+      "Python": 0.9942068293654968
     },
     "homepage": "https://echopype.readthedocs.io/",
     "created_at": "2018-08-26T00:59:09Z",
-    "updated_at": "2026-11-03T03:08:04Z"
+    "updated_at": "2026-11-19T11:46:58Z"
   },
   {
     "name": "echopype-examples",
@@ -2314,15 +2317,15 @@
     ],
     "language": "Jupyter Notebook",
     "tags": [],
-    "stars": 19,
+    "stars": 21,
     "forks": 9,
-    "issues": 23,
+    "issues": 19,
     "language_list": {
-      "Jupyter Notebook": 0.9999879218394708
+      "Jupyter Notebook": 0.9999584826036658
     },
     "homepage": "https://echopype-examples.readthedocs.io/",
     "created_at": "2021-05-10T18:34:52Z",
-    "updated_at": "2026-11-02T03:32:30Z"
+    "updated_at": "2026-11-30T08:59:52Z"
   },
   {
     "name": "spectacoular",
@@ -2334,15 +2337,15 @@
     ],
     "language": "Python",
     "tags": [],
-    "stars": 54,
-    "forks": 10,
+    "stars": 55,
+    "forks": 11,
     "issues": 13,
     "language_list": {
       "Python": 0.9375285997559487
     },
     "homepage": "https://acoular.org/spectacoular/",
     "created_at": "2021-05-20T12:30:34Z",
-    "updated_at": "2026-10-24T09:58:23Z"
+    "updated_at": "2026-11-26T09:48:13Z"
   },
   {
     "name": "openTorsion",
@@ -2355,7 +2358,7 @@
     ],
     "language": "Jupyter Notebook",
     "tags": [],
-    "stars": 28,
+    "stars": 30,
     "forks": 12,
     "issues": 1,
     "language_list": {
@@ -2364,7 +2367,7 @@
     },
     "homepage": "",
     "created_at": "2021-06-30T11:11:11Z",
-    "updated_at": "2026-05-25T08:44:45Z"
+    "updated_at": "2026-11-21T22:34:40Z"
   },
   {
     "name": "AcouPipe",
@@ -2378,13 +2381,13 @@
     "tags": [],
     "stars": 38,
     "forks": 7,
-    "issues": 21,
+    "issues": 24,
     "language_list": {
-      "Python": 0.979858617594255
+      "Python": 0.9807732962761474
     },
     "homepage": "",
     "created_at": "2021-05-10T07:07:40Z",
-    "updated_at": "2026-10-26T17:01:49Z"
+    "updated_at": "2026-11-26T09:09:04Z"
   },
   {
     "name": "QSpeakers",
@@ -2403,16 +2406,16 @@
       "loudspeaker",
       "loudspeaker-enclosure-designer"
     ],
-    "stars": 57,
+    "stars": 59,
     "forks": 6,
     "issues": 1,
     "language_list": {
-      "C++": 0.8366604948661841,
-      "OpenSCAD": 0.11333349363983937
+      "C++": 0.8322060005357621,
+      "OpenSCAD": 0.11273009069687344
     },
     "homepage": "http://brouits.free.fr/qspeakers/",
     "created_at": "2020-06-01T23:13:08Z",
-    "updated_at": "2026-10-30T11:18:18Z"
+    "updated_at": "2026-11-15T11:54:30Z"
   },
   {
     "name": "bacpipe",
@@ -2430,16 +2433,16 @@
       "computational-bioacoustics",
       "deep-learning"
     ],
-    "stars": 79,
-    "forks": 21,
+    "stars": 81,
+    "forks": 23,
     "issues": 5,
     "language_list": {
-      "Jupyter Notebook": 0.7431401313168499,
-      "Python": 0.2568598686831501
+      "Jupyter Notebook": 0.7134880603367689,
+      "Python": 0.2855091113771883
     },
-    "homepage": "https://bacpipe.readthedocs.io",
+    "homepage": "bacpipe.siriusly.me",
     "created_at": "2024-10-18T16:56:58Z",
-    "updated_at": "2026-11-04T00:07:22Z"
+    "updated_at": "2026-11-27T21:00:16Z"
   },
   {
     "name": "FLOWUnsteady",
@@ -2463,7 +2466,7 @@
       "vtol",
       "wind-turbine"
     ],
-    "stars": 394,
+    "stars": 401,
     "forks": 91,
     "issues": 46,
     "language_list": {
@@ -2471,7 +2474,7 @@
     },
     "homepage": "https://flow.byu.edu/FLOWUnsteady/",
     "created_at": "2019-09-30T19:55:38Z",
-    "updated_at": "2026-11-01T21:02:04Z"
+    "updated_at": "2026-11-27T12:13:56Z"
   },
   {
     "name": "PyMUST",
@@ -2484,7 +2487,7 @@
     ],
     "language": "Jupyter Notebook",
     "tags": [],
-    "stars": 88,
+    "stars": 89,
     "forks": 26,
     "issues": 5,
     "language_list": {
@@ -2493,7 +2496,7 @@
     },
     "homepage": null,
     "created_at": "2023-04-07T16:33:37Z",
-    "updated_at": "2026-10-27T15:59:37Z"
+    "updated_at": "2026-11-14T09:42:47Z"
   },
   {
     "name": "gibbonNetR",
@@ -2530,7 +2533,7 @@
     "forks": 7,
     "issues": 0,
     "language_list": {
-      "Python": 0.9886736792316535
+      "Python": 0.9933695076651716
     },
     "homepage": null,
     "created_at": "2026-04-20T20:58:01Z",
@@ -2553,7 +2556,7 @@
       "sound-synthesis",
       "virtual-acoustics"
     ],
-    "stars": 3,
+    "stars": 4,
     "forks": 0,
     "issues": 0,
     "language_list": {
@@ -2561,7 +2564,7 @@
     },
     "homepage": "",
     "created_at": "2024-11-20T14:08:28Z",
-    "updated_at": "2026-10-28T15:17:52Z"
+    "updated_at": "2026-11-16T16:21:54Z"
   },
   {
     "name": "BRTLibrary",
@@ -2579,7 +2582,7 @@
       "rendering",
       "spatial-audio"
     ],
-    "stars": 69,
+    "stars": 70,
     "forks": 7,
     "issues": 6,
     "language_list": {
@@ -2587,7 +2590,7 @@
     },
     "homepage": "https://grupodiana.github.io/BRT-Documentation/library/",
     "created_at": "2023-06-22T11:23:29Z",
-    "updated_at": "2026-10-16T17:38:44Z"
+    "updated_at": "2026-11-24T03:04:36Z"
   },
   {
     "name": "HawkEars",
@@ -2608,15 +2611,15 @@
       "pytorch",
       "sound-event-detection"
     ],
-    "stars": 15,
+    "stars": 18,
     "forks": 0,
     "issues": 1,
     "language_list": {
-      "Python": 0.9903869322100085
+      "Python": 0.9904709154962927
     },
     "homepage": "",
     "created_at": "2025-12-30T20:16:19Z",
-    "updated_at": "2026-11-03T14:48:03Z"
+    "updated_at": "2026-11-23T22:45:27Z"
   },
   {
     "name": "AcousTools",
@@ -2632,7 +2635,7 @@
       "holography",
       "simulation"
     ],
-    "stars": 16,
+    "stars": 17,
     "forks": 5,
     "issues": 0,
     "language_list": {
@@ -2640,7 +2643,7 @@
     },
     "homepage": "",
     "created_at": "2023-11-30T17:23:04Z",
-    "updated_at": "2026-10-27T17:17:51Z"
+    "updated_at": "2026-11-23T22:14:54Z"
   },
   {
     "name": "bioacoustics-model-zoo",
@@ -2652,15 +2655,15 @@
     ],
     "language": "Python",
     "tags": [],
-    "stars": 68,
-    "forks": 14,
+    "stars": 70,
+    "forks": 15,
     "issues": 19,
     "language_list": {
       "Python": 1.0
     },
     "homepage": null,
     "created_at": "2023-06-06T20:10:30Z",
-    "updated_at": "2026-10-01T06:00:49Z"
+    "updated_at": "2026-11-12T06:22:33Z"
   },
   {
     "name": "Infrapy",
@@ -2681,15 +2684,15 @@
       "processing"
     ],
     "stars": 54,
-    "forks": 13,
-    "issues": 13,
+    "forks": 14,
+    "issues": 15,
     "language_list": {
-      "Jupyter Notebook": 0.718762117130326,
-      "Python": 0.2393079180370407
+      "Jupyter Notebook": 0.7148080599847558,
+      "Python": 0.24349264047938796
     },
     "homepage": "",
     "created_at": "2020-03-05T22:02:03Z",
-    "updated_at": "2026-10-25T00:23:19Z"
+    "updated_at": "2026-11-10T22:28:34Z"
   },
   {
     "name": "Rolland",
@@ -2707,7 +2710,7 @@
       "rolling-noise",
       "time-domain"
     ],
-    "stars": 12,
+    "stars": 14,
     "forks": 0,
     "issues": 0,
     "language_list": {
@@ -2715,7 +2718,7 @@
     },
     "homepage": "https://rolland-rolling-noise-and-dynamics.readthedocs.io",
     "created_at": "2025-01-07T15:16:07Z",
-    "updated_at": "2026-10-20T11:39:33Z"
+    "updated_at": "2026-11-26T02:13:54Z"
   },
   {
     "name": "Triton",
@@ -2740,14 +2743,14 @@
       "whale"
     ],
     "stars": 64,
-    "forks": 38,
+    "forks": 39,
     "issues": 32,
     "language_list": {
-      "MATLAB": 0.906879926320791
+      "MATLAB": 0.9069929900400033
     },
     "homepage": "",
     "created_at": "2019-01-22T22:02:35Z",
-    "updated_at": "2026-10-21T15:56:51Z"
+    "updated_at": "2026-11-11T19:15:00Z"
   },
   {
     "name": "Chirpity",
@@ -2768,16 +2771,16 @@
       "tensorflow",
       "tensorflowjs"
     ],
-    "stars": 91,
+    "stars": 92,
     "forks": 4,
     "issues": 3,
     "language_list": {
-      "JavaScript": 0.6490259402480291,
-      "HTML": 0.24435251652674697
+      "JavaScript": 0.6499626426173022,
+      "HTML": 0.24361408505177293
     },
     "homepage": "https://chirpity.mattkirkland.co.uk",
     "created_at": "2022-01-11T10:10:24Z",
-    "updated_at": "2026-11-02T17:20:20Z"
+    "updated_at": "2026-11-28T02:58:10Z"
   },
   {
     "name": "Rthoptera",
@@ -2811,15 +2814,15 @@
     ],
     "language": "Julia",
     "tags": [],
-    "stars": 96,
-    "forks": 28,
-    "issues": 14,
+    "stars": 99,
+    "forks": 29,
+    "issues": 9,
     "language_list": {
-      "Julia": 0.9751958330955893
+      "Julia": 0.9765061923126269
     },
     "homepage": "",
     "created_at": "2020-03-09T03:30:36Z",
-    "updated_at": "2026-10-26T07:47:28Z"
+    "updated_at": "2026-11-12T07:41:12Z"
   },
   {
     "name": "ROSS",
@@ -2832,16 +2835,16 @@
     ],
     "language": "Python",
     "tags": [],
-    "stars": 216,
-    "forks": 143,
-    "issues": 19,
+    "stars": 224,
+    "forks": 146,
+    "issues": 29,
     "language_list": {
-      "Python": 0.8043170005002066,
-      "JavaScript": 0.1738036725314079
+      "Python": 0.8284343838673937,
+      "JavaScript": 0.15274882991502595
     },
     "homepage": "https://ross.readthedocs.io",
     "created_at": "2018-11-28T18:53:59Z",
-    "updated_at": "2026-11-04T01:24:24Z"
+    "updated_at": "2026-11-30T13:13:34Z"
   },
   {
     "name": "Fullwave 2.5",
@@ -2858,15 +2861,15 @@
       "simulation",
       "ultrasound"
     ],
-    "stars": 52,
+    "stars": 56,
     "forks": 10,
     "issues": 2,
     "language_list": {
-      "Python": 0.9975765525516119
+      "Python": 0.997631554311275
     },
     "homepage": "",
     "created_at": "2025-10-28T22:40:33Z",
-    "updated_at": "2026-11-02T12:46:58Z"
+    "updated_at": "2026-11-27T23:33:31Z"
   },
   {
     "name": "OSEkit",
@@ -2886,13 +2889,13 @@
     ],
     "stars": 13,
     "forks": 8,
-    "issues": 9,
+    "issues": 5,
     "language_list": {
       "Python": 1.0
     },
     "homepage": "https://osmose.ifremer.fr",
     "created_at": "2023-01-26T15:45:15Z",
-    "updated_at": "2026-11-02T07:20:28Z"
+    "updated_at": "2026-11-12T09:46:05Z"
   },
   {
     "name": "TMM",
@@ -2911,7 +2914,7 @@
       "transfer-matrix-method",
       "treaments"
     ],
-    "stars": 27,
+    "stars": 28,
     "forks": 6,
     "issues": 0,
     "language_list": {
@@ -2919,7 +2922,7 @@
     },
     "homepage": "",
     "created_at": "2021-04-27T16:56:57Z",
-    "updated_at": "2026-09-30T13:17:14Z"
+    "updated_at": "2026-11-18T17:43:13Z"
   },
   {
     "name": "Underwater Acoustic Channel Library",
@@ -2949,15 +2952,15 @@
       "spherical-harmonics",
       "stft"
     ],
-    "stars": 27,
-    "forks": 5,
-    "issues": 0,
+    "stars": 29,
+    "forks": 6,
+    "issues": 3,
     "language_list": {
-      "Python": 0.9828891301084333
+      "Python": 0.9828914021141112
     },
     "homepage": "",
     "created_at": "2026-02-23T13:11:12Z",
-    "updated_at": "2026-10-13T02:15:45Z"
+    "updated_at": "2026-11-19T01:29:29Z"
   },
   {
     "name": "Diffuser Generator",
@@ -2969,7 +2972,7 @@
       "JavaScript",
       "Python"
     ],
-    "language": "Python",
+    "language": "HTML",
     "tags": [
       "3d-printing",
       "acoustic-diffuser",
@@ -2983,13 +2986,13 @@
     "forks": 1,
     "issues": 0,
     "language_list": {
-      "Python": 0.39644581185634287,
-      "HTML": 0.39380244533156067,
-      "JavaScript": 0.2097517428120965
+      "HTML": 0.39549085381196736,
+      "Python": 0.395341613290042,
+      "JavaScript": 0.20916753289799064
     },
-    "homepage": "https://chronosauros.github.io/diffuser-generator/",
+    "homepage": "https://soundblooms.com/tools/diffuser-generator",
     "created_at": "2026-10-22T16:10:56Z",
-    "updated_at": "2026-10-27T08:00:08Z"
+    "updated_at": "2026-11-16T20:59:25Z"
   },
   {
     "name": "Underwater-Acoustic-Synthetic-Dataset",
@@ -3007,5 +3010,34 @@
       "Python"
     ],
     "language": "Python"
+  },
+  {
+    "name": "zea",
+    "url": "https://github.com/tue-bmd/zea",
+    "description": "zea: A Toolbox for Cognitive Ultrasound Imaging",
+    "category": "Health",
+    "techs": [
+      "Python"
+    ],
+    "language": "Python",
+    "tags": [
+      "deep-learning",
+      "generative-models",
+      "jax",
+      "keras",
+      "python",
+      "pytorch",
+      "tensorflow",
+      "ultrasound-imaging"
+    ],
+    "stars": 118,
+    "forks": 26,
+    "issues": 49,
+    "language_list": {
+      "Python": 0.9913892293441101
+    },
+    "homepage": "https://zea.readthedocs.io",
+    "created_at": "2025-06-04T14:23:32Z",
+    "updated_at": "2026-11-27T01:34:37Z"
   }
 ]
