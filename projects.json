@@ -166,7 +166,7 @@
     "name": "tascar",
     "url": "https://github.com/gisogrimm/tascar/",
     "description": "toolbox for acoustic scene creation and rendering",
-    "category": "Health",
+    "category": "Health, Ultrasound",
     "techs": "C++"
   },
   {
@@ -180,14 +180,14 @@
     "name": "openMHA",
     "url": "https://github.com/HoerTech-gGmbH/openMHA",
     "description": "The open Master Hearing Aid (openMHA)",
-    "category": "Health",
+    "category": "Health, Ultrasound",
     "techs": "C"
   },
   {
     "name": "Cape4all",
     "url": "https://github.com/HoerTech-gGmbH/Cape4all",
     "description": "Open Hardware Multichannel Sound Interface for Hearing Aid Research on Beaglebone Black",
-    "category": "Health"
+    "category": "Health, Ultrasound"
   },
   {
     "name": "AudioMoth",
@@ -718,7 +718,7 @@
     "name": "PyMUST",
     "url": "https://github.com/creatis-ULTIM/PyMUST",
     "description": "Python reimplementation of the MUST ultrasound toolbox for synthetic ultrasound image simulation and reconstruction (transducers, delays, B-mode and Doppler beamforming)",
-    "category": "Health",
+    "category": "Health, Ultrasound",
     "techs": "Python"
   },
   {
@@ -760,7 +760,7 @@
     "name": "AcousTools",
     "url": "https://github.com/JoshuaMukherjee/AcousTools",
     "description": "PyTorch-based toolkit for acoustic holography: simulate, solve, analyse and deploy ultrasound phased-array fields from idea to hardware",
-    "category": "Ultrasound",
+    "category": "Health, Ultrasound",
     "techs": "Python"
   },
   {
@@ -823,7 +823,7 @@
     "name": "Fullwave 2.5",
     "url": "https://github.com/pinton-lab/fullwave25",
     "description": "GPU-accelerated FDTD ultrasound wave propagation simulator with heterogeneous power-law attenuation for complex biological tissues",
-    "category": "Health",
+    "category": "Health, Ultrasound",
     "techs": "Python"
   },
   {
@@ -884,7 +884,7 @@
     "name": "zea",
     "url": "https://github.com/tue-bmd/zea",
     "description": "Toolbox for cognitive ultrasound imaging: ultrasound signal processing, image reconstruction and deep learning, built on Keras 3 (JAX, PyTorch or TensorFlow)",
-    "category": "Health",
+    "category": "Health, Ultrasound",
     "techs": "Python"
   }
 ]
