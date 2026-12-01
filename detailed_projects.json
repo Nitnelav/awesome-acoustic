@@ -166,7 +166,7 @@
       "microphone-array-processing",
       "signal-processing"
     ],
-    "stars": 672,
+    "stars": 673,
     "forks": 167,
     "issues": 53,
     "language_list": {
@@ -174,7 +174,7 @@
     },
     "homepage": "https://acoular.org/acoular",
     "created_at": "2015-01-23T11:02:57Z",
-    "updated_at": "2026-11-22T19:10:18Z"
+    "updated_at": "2026-12-01T06:02:14Z"
   },
   {
     "name": "Pyroomacoustics",
@@ -197,7 +197,7 @@
     ],
     "stars": 2018,
     "forks": 508,
-    "issues": 39,
+    "issues": 40,
     "language_list": {
       "Python": 0.9018564182461402
     },
@@ -266,7 +266,7 @@
       "room-acoustics",
       "sound"
     ],
-    "stars": 308,
+    "stars": 309,
     "forks": 75,
     "issues": 124,
     "language_list": {
@@ -274,7 +274,7 @@
     },
     "homepage": "https://i-simpa.univ-gustave-eiffel.fr/",
     "created_at": "2014-03-20T09:11:46Z",
-    "updated_at": "2026-11-23T12:17:23Z"
+    "updated_at": "2026-11-30T16:18:37Z"
   },
   {
     "name": "NoiseModelling",
@@ -430,9 +430,9 @@
     ],
     "stars": 1766,
     "forks": 299,
-    "issues": 26,
+    "issues": 25,
     "language_list": {
-      "Python": 0.9921655402979899
+      "Python": 0.9910918621293938
     },
     "homepage": "https://birdnet-team.github.io/BirdNET-Analyzer/",
     "created_at": "2021-09-22T13:29:56Z",
@@ -478,15 +478,15 @@
       "localisation",
       "whales"
     ],
-    "stars": 76,
-    "forks": 28,
-    "issues": 33,
+    "stars": 77,
+    "forks": 29,
+    "issues": 34,
     "language_list": {
       "Java": 0.884767849893781
     },
     "homepage": "http://www.pamguard.org/",
     "created_at": "2022-01-07T10:43:12Z",
-    "updated_at": "2026-11-12T14:50:39Z"
+    "updated_at": "2026-11-30T17:16:04Z"
   },
   {
     "name": "Soundata",
@@ -532,15 +532,15 @@
       "python",
       "scipy"
     ],
-    "stars": 9282,
-    "forks": 1169,
+    "stars": 9295,
+    "forks": 1170,
     "issues": 45,
     "language_list": {
-      "Python": 0.999841492642776
+      "Python": 0.9998462895358824
     },
     "homepage": "https://librosa.org/",
     "created_at": "2012-10-20T14:21:01Z",
-    "updated_at": "2026-11-30T15:57:27Z"
+    "updated_at": "2026-12-01T08:47:42Z"
   },
   {
     "name": "friture",
@@ -592,7 +592,7 @@
       "vscode-extension",
       "waveform"
     ],
-    "stars": 79,
+    "stars": 80,
     "forks": 13,
     "issues": 5,
     "language_list": {
@@ -600,7 +600,7 @@
     },
     "homepage": "https://marketplace.visualstudio.com/items?itemName=simzhou.audiolens",
     "created_at": "2026-05-14T11:40:49Z",
-    "updated_at": "2026-11-29T07:20:21Z"
+    "updated_at": "2026-12-01T01:21:45Z"
   },
   {
     "name": "tascar",
@@ -655,8 +655,8 @@
     ],
     "language": "C",
     "tags": [],
-    "stars": 346,
-    "forks": 97,
+    "stars": 348,
+    "forks": 98,
     "issues": 0,
     "language_list": {
       "C": 0.3286394243680981,
@@ -666,7 +666,7 @@
     },
     "homepage": "http://www.openmha.org",
     "created_at": "2017-02-01T15:26:03Z",
-    "updated_at": "2026-11-25T08:48:36Z"
+    "updated_at": "2026-12-01T04:09:40Z"
   },
   {
     "name": "Cape4all",
@@ -778,8 +778,8 @@
       "signal-processing"
     ],
     "stars": 1747,
-    "forks": 298,
-    "issues": 84,
+    "forks": 299,
+    "issues": 87,
     "language_list": {
       "Python": 0.9721178665601481
     },
@@ -818,7 +818,7 @@
       "wavelet-analysis",
       "wavelet-transform"
     ],
-    "stars": 3388,
+    "stars": 3387,
     "forks": 151,
     "issues": 16,
     "language_list": {
@@ -827,7 +827,7 @@
     },
     "homepage": "https://audioflux.top",
     "created_at": "2023-01-16T09:53:04Z",
-    "updated_at": "2026-11-27T09:04:46Z"
+    "updated_at": "2026-12-01T01:53:13Z"
   },
   {
     "name": "DCASE",
@@ -1053,8 +1053,8 @@
     "description": "The Community Hub for Open-source Room Acoustics Software (CHORAS)",
     "tags": [],
     "stars": 55,
-    "forks": 15,
-    "issues": 40,
+    "forks": 16,
+    "issues": 41,
     "language": "Batchfile",
     "language_list": {
       "Batchfile": 0.6589877835951135,
@@ -1256,7 +1256,7 @@
     "description": "Learning audio concepts from natural language supervision",
     "tags": [],
     "stars": 680,
-    "forks": 54,
+    "forks": 55,
     "issues": 16,
     "language": "Python",
     "language_list": {
@@ -1331,7 +1331,7 @@
     },
     "homepage": "https://aka.ms/GeneralAI",
     "created_at": "2019-07-23T04:15:28Z",
-    "updated_at": "2026-11-30T14:58:15Z"
+    "updated_at": "2026-12-01T05:41:03Z"
   },
   {
     "name": "EAVR-v2",
@@ -1764,9 +1764,9 @@
     "tags": [],
     "stars": 38,
     "forks": 13,
-    "issues": 1,
+    "issues": 0,
     "language_list": {
-      "Python": 0.9999610668614362
+      "Python": 0.9999237441035128
     },
     "homepage": null,
     "created_at": "2022-03-06T10:41:10Z",
@@ -1976,7 +1976,7 @@
       "python",
       "scientific-machine-learning"
     ],
-    "stars": 1269,
+    "stars": 1270,
     "forks": 373,
     "issues": 61,
     "language_list": {
@@ -1984,7 +1984,7 @@
     },
     "homepage": "https://pydmd.github.io/PyDMD/",
     "created_at": "2017-06-12T12:33:47Z",
-    "updated_at": "2026-11-30T13:49:01Z"
+    "updated_at": "2026-12-01T05:49:21Z"
   },
   {
     "name": "GSound-SIR",
@@ -2299,7 +2299,7 @@
     ],
     "stars": 143,
     "forks": 98,
-    "issues": 122,
+    "issues": 123,
     "language_list": {
       "Python": 0.9942068293654968
     },
@@ -2437,8 +2437,8 @@
     "forks": 23,
     "issues": 5,
     "language_list": {
-      "Jupyter Notebook": 0.7134880603367689,
-      "Python": 0.2855091113771883
+      "Jupyter Notebook": 0.7134301660956194,
+      "Python": 0.285567086990383
     },
     "homepage": "bacpipe.siriusly.me",
     "created_at": "2024-10-18T16:56:58Z",
@@ -2615,7 +2615,7 @@
     "forks": 0,
     "issues": 1,
     "language_list": {
-      "Python": 0.9904709154962927
+      "Python": 0.9911159144724402
     },
     "homepage": "",
     "created_at": "2025-12-30T20:16:19Z",
@@ -2837,10 +2837,10 @@
     "tags": [],
     "stars": 224,
     "forks": 146,
-    "issues": 29,
+    "issues": 28,
     "language_list": {
-      "Python": 0.8284343838673937,
-      "JavaScript": 0.15274882991502595
+      "Python": 0.820775820419128,
+      "JavaScript": 0.15992950651674137
     },
     "homepage": "https://ross.readthedocs.io",
     "created_at": "2018-11-28T18:53:59Z",
