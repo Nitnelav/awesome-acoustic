@@ -20,6 +20,8 @@ function renderProjectsByCategory(list) {
     container.innerHTML = '<div class="col-12"><p class="text-center">No projects found.</p></div>';
     return;
   }
+  // Build everything off-DOM, then insert once (single layout pass)
+  const frag = document.createDocumentFragment();
   // Get unique categories
   const categories = [...new Set(list.map(p => p.category).filter(Boolean))];
   categories.forEach(category => {
@@ -29,7 +31,7 @@ function renderProjectsByCategory(list) {
     const categoryHeader = document.createElement('div');
     categoryHeader.className = 'col-12 category-header';
     categoryHeader.innerHTML = `<h4 id="${categoryId}" class='mt-4 mb-3'>${category}</h4>`;
-    container.appendChild(categoryHeader);
+    frag.appendChild(categoryHeader);
     
     // Add to menu
     const menuItem = document.createElement('li');
@@ -73,9 +75,10 @@ function renderProjectsByCategory(list) {
             </div>
           </div>
       `;
-      container.appendChild(projectCardContainer);
+      frag.appendChild(projectCardContainer);
     });
   });
+  container.appendChild(frag);
   // Add click event to tags to set search filter
   const searchInput = document.getElementById('search');
   container.querySelectorAll('.tag').forEach(tagEl => {
@@ -94,6 +97,7 @@ function getTechIcon(tech) {
 
   if (!tech) return '';
 
+  let tech_lower;
   if (tech === 'C++') {
     tech_lower = 'cplusplus';
   } else if (tech === 'Jupyter Notebook') {
@@ -112,7 +116,7 @@ function getTechIcon(tech) {
     tech_lower = tech.toLowerCase();
   }
   // Instead of checking if the image exists, use onerror fallback in the <img> tag
-  let deviconUrl = `https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/${tech_lower}/${tech_lower}-original.svg`;
+  let deviconUrl = `https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/${tech_lower}/${tech_lower}-original.svg`;
 
   if (tech_lower === "book") {
     deviconUrl = "https://www.svgrepo.com/download/528057/book-2.svg";
@@ -120,7 +124,7 @@ function getTechIcon(tech) {
 
   // If the image fails to load, it will show the tech text instead
   return `<span style="position:relative;">
-    <img height='${size}' width='${size}' src="${deviconUrl}" alt="${tech}" title="${tech}" 
+    <img height='${size}' width='${size}' loading="lazy" decoding="async" src="${deviconUrl}" alt="${tech}" title="${tech}" 
       onerror="this.style.display='none'; this.parentNode.querySelector('span.fallback').style.display='inline';" />
     <span class="fallback" style="display:none;background:#e0e0e0; padding:2px 6px; border-radius:4px; font-size:0.95em;">${tech}</span>
   </span>`;

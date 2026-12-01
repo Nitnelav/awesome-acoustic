@@ -13,6 +13,11 @@ body {
   margin-right: 10px;
   vertical-align: middle;
 }
+/* Skip layout/paint of off-screen cards (lazy rendering, keeps search/anchors/Ctrl+F working) */
+.project-container {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 160px;
+}
 .project-card {
   margin-bottom: 0.5rem;
 }
