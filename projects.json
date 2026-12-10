@@ -886,5 +886,12 @@
     "description": "Toolbox for cognitive ultrasound imaging: ultrasound signal processing, image reconstruction and deep learning, built on Keras 3 (JAX, PyTorch or TensorFlow)",
     "category": "Health, Ultrasound",
     "techs": "Python"
+  },
+  {
+    "name": "stl2bem",
+    "url": "https://github.com/Kwon-Junhyeong/stl2bem",
+    "description": "A Python boundary element solver for acoustic scattering and microphone array transfer functions on rigid bodies from closed STL meshes.",
+    "category": "General Tools",
+    "techs": "Python"
   }
 ]
