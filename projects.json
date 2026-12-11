@@ -76,6 +76,13 @@
     "techs": ["C++", "Python"]
   },
   {
+  "name": "auralis",
+  "url": "https://github.com/frenchmarcel/auralis",
+  "description": "Hybrid auralization engine for room and outdoor acoustics",
+  "category": "Room Acoustics",
+  "techs": ["C++", "Python"]
+  },
+  {
     "name": "NoiseModelling",
     "url": "https://github.com/Universite-Gustave-Eiffel/NoiseModelling",
     "description": "A open-source model to compute noise maps.",
