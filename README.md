@@ -15,7 +15,7 @@ Read the detailed scope of this list in [SCOPE.md](SCOPE.md).
 - [Soundscape](#soundscape)
 - [Bioacoustics](#bioacoustics)
 - [Music](#music)
-- [Health](#health)
+- [Health, Ultrasound](#health-ultrasound)
 - [Education](#education)
 - [AeroAcoustics](#aeroacoustics)
 - [AI, Machine Learning](#ai-machine-learning)
@@ -23,7 +23,6 @@ Read the detailed scope of this list in [SCOPE.md](SCOPE.md).
 - [Hardware](#hardware)
 - [Seismology](#seismology)
 - [Underwater Acoustics](#underwater-acoustics)
-- [Ultrasound](#ultrasound)
 
 
 ## Databases
@@ -58,6 +57,7 @@ Read the detailed scope of this list in [SCOPE.md](SCOPE.md).
 | [SpheroidalWaves.jl](https://github.com/brandynlucca/SpheroidalWaves.jl) | Arbitrary-precision prolate and oblate spheroidal wave functions. | Julia |
 | [spectacoular](https://github.com/acoular/spectacoular) | Extension for in-browser GUI applications with Acoular at minimal programming effort | Python |
 | [j-Wave](https://github.com/ucl-bug/jwave) | A JAX-based research framework for differentiable and parallelizable acoustic simulations, on CPU, GPUs and TPUs | Python |
+| [stl2bem](https://github.com/Kwon-Junhyeong/stl2bem) | Microphone array transfer functions and HRTFs from rigid-body STL meshes using the boundary element method (BEM) on CPU or GPU. | Python |
 
 
 ## Signal Processing
@@ -81,6 +81,7 @@ Read the detailed scope of this list in [SCOPE.md](SCOPE.md).
 | [DEISM](https://github.com/audiolabs/DEISM) | Diffraction Enhanced Image Source Method (Python) | C++ |
 | [Virtual Acoustics](https://www.virtualacoustics.org/) | creates audible sound from a purely virtual situation | C++ |
 | [I-Simpa](https://github.com/Universite-Gustave-Eiffel/I-Simpa) | An Open Source software for 3D sound propagation modelling | C++ |
+| [auralis](https://github.com/frenchmarcel/auralis) | Hybrid auralization engine for room and outdoor acoustics. | Python |
 | [edg-acoustics](https://github.com/Building-acoustics-TU-Eindhoven/edg-acoustics) | Wave-based room acoustic modeling package with the DG method | Python |
 | [CHORAS](https://github.com/Building-acoustics-TU-Eindhoven/CHORAS) | The Community Hub for Open-source Room Acoustics Software (CHORAS) | Batchfile |
 | [Diffusion](https://github.com/Building-acoustics-TU-Eindhoven/Diffusion) | This is a diffusion equation model for room acoustics predictions, developed in Python. | Python |
@@ -169,7 +170,7 @@ Read the detailed scope of this list in [SCOPE.md](SCOPE.md).
 | [audioFlux](https://github.com/libAudioFlux/audioFlux) | A library for audio and music analysis, feature extraction. | C |
 
 
-## Health
+## Health, Ultrasound
 
 | Package | Description | Language |
 |---------|-------------|----------|
@@ -177,6 +178,7 @@ Read the detailed scope of this list in [SCOPE.md](SCOPE.md).
 | [openMHA](https://github.com/HoerTech-gGmbH/openMHA) | The open Master Hearing Aid (openMHA) | C |
 | [Cape4all](https://github.com/HoerTech-gGmbH/Cape4all) | Open Hardware Multichannel Sound Interface for Hearing Aid Research on Beaglebone Black | None |
 | [PyMUST](https://github.com/creatis-ULTIM/PyMUST) | Python reimplementation of the MUST ultrasound toolbox for synthetic ultrasound image simulation and reconstruction (transducers, delays, B-mode and Doppler beamforming) | Jupyter Notebook |
+| [AcousTools](https://github.com/JoshuaMukherjee/AcousTools) | A Python based library for working with acoustic fields for holography | Python |
 | [Fullwave 2.5](https://github.com/pinton-lab/fullwave25) | Fullwave 2.5: Ultrasound wave propagation simulation with heterogeneous power law attenuation modelling capabilities | Python |
 | [zea](https://github.com/tue-bmd/zea) | zea: A Toolbox for Cognitive Ultrasound Imaging | Python |
 
@@ -257,10 +259,3 @@ Read the detailed scope of this list in [SCOPE.md](SCOPE.md).
 | [UnderwaterAcoustics.jl](https://github.com/org-arl/UnderwaterAcoustics.jl) | Julia toolbox for underwater acoustic modeling | Julia |
 | [OSEkit](https://github.com/Project-OSmOSE/OSEkit) | OSEkit is an open source suite of tools written in python and dedicated to the management and analysis of data in underwater passive acoustics. | Python |
 | [Underwater Acoustic Channel Library](https://uwa-channels.github.io/) | Library of underwater acoustic communication channel impulse responses recorded during at-sea experiments, with accompanying noise models and tools to apply them to signals |  |
-
-
-## Ultrasound
-
-| Package | Description | Language |
-|---------|-------------|----------|
-| [AcousTools](https://github.com/JoshuaMukherjee/AcousTools) | A Python based library for working with acoustic fields for holography | Python |
