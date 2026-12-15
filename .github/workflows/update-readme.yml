@@ -1,9 +1,7 @@
 name: Update README from JSON
 
+# Manual run only: update-projects.yml regenerates README.md on every push.
 on:
-  push:
-    paths:
-      - 'detailed_projects.json'
   workflow_dispatch:
 
 jobs:

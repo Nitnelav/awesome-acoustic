@@ -26,16 +26,22 @@ jobs:
         run: |
           python scripts/update_projects.py
 
+      # Generated here rather than in update-readme.yml: a push made with
+      # GITHUB_TOKEN does not trigger other workflows.
+      - name: Generate README.md from detailed_projects.json
+        run: |
+          python scripts/update_readme.py
+
       - name: Commit changes
         run: |
           git config --global user.name 'Nitnelav'
           git config --global user.email 'Nitnelav@users.noreply.github.com'
-          git add detailed_projects.json
+          git add detailed_projects.json README.md
           if [ -z "$(git status --porcelain)" ]; then
             echo "No changes to commit"
             exit 0
           fi
-          git commit -m "Update detailed_projects.json from github [auto]"
+          git commit -m "Update detailed_projects.json and README.md [auto]"
           git remote set-url origin https://nitnelav:${{ secrets.GITHUB_TOKEN }}@github.com/${{ github.repository }}
           git pull --rebase origin ${GITHUB_REF_NAME}
           git push origin HEAD:${GITHUB_REF_NAME}
