@@ -881,7 +881,7 @@
     "techs": "Python"
   },
   {
-        "name": "j-Wave",
+    "name": "j-Wave","name": "j-Wave",
     "url": "https://github.com/ucl-bug/jwave",
     "description": "Differentiable, GPU-ready acoustic simulations in JAX, largely a port of k-Wave designed to plug into machine learning and inverse problem pipelines",
     "category": "General Tools",
