@@ -881,7 +881,7 @@
     "techs": "Python"
   },
   {
-    "name": "j-Wave",
+        "name": "j-Wave",
     "url": "https://github.com/ucl-bug/jwave",
     "description": "Differentiable, GPU-ready acoustic simulations in JAX, largely a port of k-Wave designed to plug into machine learning and inverse problem pipelines",
     "category": "General Tools",
@@ -889,12 +889,12 @@
   },
   {
     "name": "zea",
-      escription": "Toolbox for cognitive ultrasound imaging: ultrasound signal processing, image reconstruction and deep learning, built on Keras 3 (JAX, PyTorch or TensorFlow)",
+    "url": "https://github.com/tue-bmd/zea",
+    "description": "Toolbox for cognitive ultrasound imaging: ultrasound signal processing, image reconstruction and deep learning, built on Keras 3 (JAX, PyTorch or TensorFlow)",
     "category": "Health, Ultrasound",
     "techs": "Python"
   },
   {
-    {
     "name": "EchoSight",
     "url": "https://github.com/nazeeh111/EchoSight",
     "description": "Reconstructs published ultrasound measurements into volumes, with a separate pipeline that studies acoustic room mapping.",
