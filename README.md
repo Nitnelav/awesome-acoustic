@@ -57,7 +57,7 @@ Read the detailed scope of this list in [SCOPE.md](SCOPE.md).
 | [SpheroidalWaves.jl](https://github.com/brandynlucca/SpheroidalWaves.jl) | Arbitrary-precision prolate and oblate spheroidal wave functions. | Julia |
 | [spectacoular](https://github.com/acoular/spectacoular) | Extension for in-browser GUI applications with Acoular at minimal programming effort | Python |
 | [j-Wave](https://github.com/ucl-bug/jwave) | A JAX-based research framework for differentiable and parallelizable acoustic simulations, on CPU, GPUs and TPUs | Python |
-| [stl2bem](https://github.com/Kwon-Junhyeong/stl2bem) | Microphone array transfer functions and HRTFs from rigid-body STL meshes using the boundary element method (BEM) on CPU or GPU. | Python |
+| [stl2bem](https://github.com/Kwon-Junhyeong/stl2bem) | Compute microphone array transfer functions and HRTFs from closed STL meshes with rigid or impedance boundaries using the boundary element method (BEM) on a CPU or NVIDIA GPU. | Python |
 
 
 ## Signal Processing
@@ -181,6 +181,7 @@ Read the detailed scope of this list in [SCOPE.md](SCOPE.md).
 | [AcousTools](https://github.com/JoshuaMukherjee/AcousTools) | A Python based library for working with acoustic fields for holography | Python |
 | [Fullwave 2.5](https://github.com/pinton-lab/fullwave25) | Fullwave 2.5: Ultrasound wave propagation simulation with heterogeneous power law attenuation modelling capabilities | Python |
 | [zea](https://github.com/tue-bmd/zea) | zea: A Toolbox for Cognitive Ultrasound Imaging | Python |
+| [EchoSight](https://github.com/nazeeh111/EchoSight) | Reconstruct published ultrasound measurements into volumes; a separate pipeline studies acoustic room mapping. | Python |
 
 
 ## Education
