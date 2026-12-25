@@ -48,6 +48,13 @@
     "techs": "Python"
   },
   {
+    "name": "SoundMap",
+    "url": "https://github.com/nazeeh111/SoundMap",
+    "description": "Compare microphone-array source maps across frequency bands from WAV or HDF5 recordings.",
+    "category": "Signal Processing",
+    "techs": "Python"
+  },
+  {
     "name": "Pyroomacoustics",
     "url": "https://github.com/LCAV/pyroomacoustics",
     "description": "Pyroomacoustics is a package for audio signal processing for indoor applications. It was developed as a fast prototyping platform for beamforming algorithms in indoor scenarios.",
