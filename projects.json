@@ -907,5 +907,12 @@
     "description": "A Python boundary element solver for acoustic scattering and microphone array transfer functions on rigid bodies from closed STL meshes.",
     "category": "General Tools",
     "techs": "Python"
+  },
+  {
+    "name": "diffractroom",
+    "url": "https://github.com/Kwon-Junhyeong/diffractroom",
+    "description": "Multichannel room impulse responses with edge diffraction on 2D floor plans",
+    "category": "Room Acoustics",
+    "techs": "Python"
   }
 ]
