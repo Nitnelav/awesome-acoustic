@@ -98,6 +98,7 @@ Read the detailed scope of this list in [SCOPE.md](SCOPE.md).
 | [DeepONet for Acoustic Wave Propagation](https://github.com/dtu-act/deeponet-acoustic-wave-prop) | Code for training and inferring acoustic wave propagation in 3D | Python |
 | [shroom](https://github.com/Yhonatangayer/shroom) | Spherical Harmonics ROOM, an open-source Python library for room acoustics simulation using Ambisonics, https://arxiv.org/abs/2603.27342, installable via {pip install pyshroom}. | Python |
 | [Diffuser Generator](https://github.com/Chronosauros/diffuser-generator) | Browser generator of printable acoustic diffuser tiles (QRD) by Soundblooms | HTML |
+| [diffractroom](https://github.com/Kwon-Junhyeong/diffractroom) | Multichannel room impulse responses with edge diffraction on 2D floor plans | Python |
 
 
 ## Environment
